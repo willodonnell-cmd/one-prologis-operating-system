@@ -1,0 +1,17 @@
+{
+  "name": "one-prologis-operating-system",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared-state executive operating system for One Prologis leadership discussion.",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check public/app.js && node --check worker/index.js && node --check scripts/build-sites.mjs",
+    "build": "node scripts/build-sites.mjs",
+    "test": "node tests/smoke-test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

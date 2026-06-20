@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/workspace-state.json
+.DS_Store
+.wrangler/
+.vinext/
+.env
+.env.local

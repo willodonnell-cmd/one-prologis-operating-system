@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "updatedAt": "",
+  "updatedBy": "System",
+  "decisions": {
+    "customer-selection": { "status": "Unresolved", "decision": "", "notes": "" },
+    "customer-ownership": { "status": "Unresolved", "decision": "", "notes": "" },
+    "account-motion": { "status": "Unresolved", "decision": "", "notes": "" },
+    "capabilities": { "status": "Unresolved", "decision": "", "notes": "" },
+    "delivery-accountability": { "status": "Unresolved", "decision": "", "notes": "" },
+    "enablement": { "status": "Unresolved", "decision": "", "notes": "" }
+  },
+  "accountCandidates": [],
+  "capabilityReadiness": {
+    "customer-understanding": { "status": "Unresolved", "notes": "" },
+    "account-ownership": { "status": "Unresolved", "notes": "" },
+    "solution-discovery": { "status": "Unresolved", "notes": "" },
+    "solution-design": { "status": "Unresolved", "notes": "" },
+    "engine-orchestration": { "status": "Unresolved", "notes": "" },
+    "delivery-expansion": { "status": "Unresolved", "notes": "" }
+  },
+  "enablementReadiness": {
+    "customer-data-strategy": { "status": "Unresolved", "notes": "" },
+    "sales-operations": { "status": "Unresolved", "notes": "" },
+    "it-tools": { "status": "Unresolved", "notes": "" },
+    "hr-org-design": { "status": "Unresolved", "notes": "" },
+    "marketing": { "status": "Unresolved", "notes": "" },
+    "finance": { "status": "Unresolved", "notes": "" },
+    "operations-delivery-governance": { "status": "Unresolved", "notes": "" }
+  },
+  "workstreams": {
+    "segmentation-priority-accounts": { "status": "Unresolved", "accountableRole": "", "phase": "", "kpiDecision": "", "notes": "" },
+    "integrated-account-ownership": { "status": "Unresolved", "accountableRole": "", "phase": "", "kpiDecision": "", "notes": "" },
+    "engine-participation-decision-rights": { "status": "Unresolved", "accountableRole": "", "phase": "", "kpiDecision": "", "notes": "" },
+    "delivery-customer-realization": { "status": "Unresolved", "accountableRole": "", "phase": "", "kpiDecision": "", "notes": "" },
+    "enablement-foundation": { "status": "Unresolved", "accountableRole": "", "phase": "", "kpiDecision": "", "notes": "" },
+    "proof-of-model-review": { "status": "Unresolved", "accountableRole": "", "phase": "", "kpiDecision": "", "notes": "" }
+  },
+  "proofMetrics": {
+    "customer-problem-solved": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "value-realized": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "customer-feedback": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "expansion-pull-through": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "multi-engine-pipeline": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "conversion": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "expansion-revenue": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "attachment": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "priority-account-plans": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "discovery-beyond-lease-events": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "solution-designs-completed": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "account-cadence-adherence": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "delivery-milestone-reliability": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "handoff-quality": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "decision-cycle-time": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "unresolved-ownership-issues": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "salesforce-completeness": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "customer-data-quality": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "requirements-completion": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" },
+    "role-clarity-feedback": { "selected": false, "threshold": "", "ownerRole": "", "notes": "" }
+  },
+  "questions": [],
+  "globalNotes": ""
+}
